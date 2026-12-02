@@ -128,6 +128,5 @@ Paria, A., Neogy, S., Giri, A., Dutta, S., Sureephong, P., Ravana, S. D. *Eco-Fr
 ---
 
 ## 🎓 Academic Defense Information
-* **Author:** M. Shreya (Roll No: 123ad0031)
-* **Supervisor:** Dr. N. Srinivas Naik
+* **Authors:** M. Shreya (Roll No: 123ad0031),A.Raghavendra(123ad0038),A.Praneesh Mishra(123ec0043)
 * **Department:** Department of Computer Science and Engineering, IIITDM Kurnool
