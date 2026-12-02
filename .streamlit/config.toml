@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#315e43"
+backgroundColor = "#f6f3ec"
+secondaryBackgroundColor = "#fffdf8"
+textColor = "#20352b"
+borderColor = "#e2dbcf"
+baseRadius = "0.85rem"
+showWidgetBorder = true
+font = "sans serif"
+
+[theme.sidebar]
+primaryColor = "#c8dc99"
+backgroundColor = "#102b23"
+secondaryBackgroundColor = "#1d3b30"
+textColor = "#f5f4e9"
+borderColor = "#38594d"
+
+[server]
+runOnSave = true

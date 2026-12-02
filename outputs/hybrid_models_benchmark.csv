@@ -1,0 +1,10 @@
+Model Strategy,Base Algorithm,Optimizer,Category,Test Accuracy (%),Macro F1,Train Accuracy (%),Overfit Gap,Tuned LR,Tuned Depth,Tuned Trees,Optimization Time (s),Energy (kWh),CO2eq (g)
+CatBoost + SSA,CatBoost,SSA,Proposed Model,94.32,0.865,99.68,0.0536,0.1476,3,271,97.32,0.001217,0.864
+CatBoost + PPSO,CatBoost,PPSO,Swarm Variant,95.81,0.8892,100.0,0.0419,0.1475,6,200,158.97,0.001987,1.411
+CatBoost + GWO,CatBoost,GWO,Swarm Variant,93.24,0.8397,99.18,0.0594,0.1887,4,50,134.2,0.001677,1.191
+CatBoost + PSO,CatBoost,PSO,Classical Swarm Baseline,95.81,0.8892,100.0,0.0419,0.1475,6,200,169.02,0.002113,1.5
+CatBoost + GA,CatBoost,GA,Evolutionary Baseline,90.14,0.7942,96.9,0.0676,0.0354,3,306,147.3,0.001841,1.307
+XGBoost + SSA,XGBoost,SSA,Alternative GBDT,92.7,0.7851,100.0,0.073,0.157,3,273,53.26,0.000666,0.473
+XGBoost + PPSO,XGBoost,PPSO,Alternative GBDT,93.51,0.7877,100.0,0.0649,0.1383,3,326,51.43,0.000643,0.456
+XGBoost + GWO,XGBoost,GWO,Alternative GBDT,93.38,0.7871,100.0,0.0662,0.1476,3,271,42.01,0.000525,0.373
+Standard Grid Search Benchmark,CatBoost,Grid Search,Exhaustive Baseline,95.54,0.8805,100.0,0.0446,0.1,6,200,124.79,0.001560,1.108
